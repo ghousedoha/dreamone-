@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream One Digital Marketing — Business Growth Partner</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1A1F1A;
+    --ink-soft:#3A4138;
+    --paper:#F7F4ED;
+    --paper-dim:#EFEADD;
+    --gold:#C9962C;
+    --gold-soft:#E3BE6E;
+    --terracotta:#B8542F;
+    --line:rgba(26,31,26,0.14);
+    --line-strong:rgba(26,31,26,0.28);
+    --shadow:0 18px 40px rgba(26,31,26,0.10);
+    --max:1180px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Manrope',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img,svg{display:block;}
+  a{color:inherit;text-decoration:none;}
+
+  h1,h2,h3{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    line-height:1.05;
+  }
+
+  .wrap{
+    max-width:var(--max);
+    margin:0 auto;
+    padding:0 32px;
+  }
+
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--terracotta);
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:'';
+    width:7px;height:7px;
+    background:var(--terracotta);
+    border-radius:50%;
+    display:inline-block;
+  }
+
+  /* ===== reduced motion ===== */
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important; transition:none !important; scroll-behavior:auto !important;}
+  }
+
+  /* ===== focus visibility ===== */
+  a:focus-visible, button:focus-visible{
+    outline:2.5px solid var(--terracotta);
+    outline-offset:3px;
+    border-radius:2px;
+  }
+
+  /* ===================== NAV ===================== */
+  header{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(247,244,237,0.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    max-width:var(--max);
+    margin:0 auto;
+    padding:18px 32px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+  }
+  .logo{
+    display:flex;
+    align-items:baseline;
+    gap:8px;
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:21px;
+  }
+  .logo .mark{
+    width:11px;height:11px;
+    background:var(--terracotta);
+    border-radius:50%;
+    display:inline-block;
+    transform:translateY(-1px);
+  }
+  .logo .tag{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    letter-spacing:0.1em;
+    color:var(--ink-soft);
+    text-transform:uppercase;
+    border-left:1px solid var(--line-strong);
+    padding-left:10px;
+    margin-left:2px;
+  }
+  .navlinks{
+    display:flex;
+    gap:34px;
+    font-size:14.5px;
+    font-weight:600;
+  }
+  .navlinks a{
+    position:relative;
+    padding:4px 0;
+    color:var(--ink-soft);
+    transition:color .2s ease;
+  }
+  .navlinks a:hover{color:var(--ink);}
+  .navlinks a::after{
+    content:'';
+    position:absolute;
+    left:0;bottom:-2px;
+    width:0%;height:2px;
+    background:var(--gold);
+    transition:width .25s ease;
+  }
+  .navlinks a:hover::after{width:100%;}
+  .nav-cta{
+    background:var(--ink);
+    color:var(--paper);
+    padding:10px 20px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:700;
+    transition:background .2s ease, transform .2s ease;
+  }
+  .nav-cta:hover{background:var(--terracotta); transform:translateY(-1px);}
+  .menu-btn{display:none;}
+
+  @media (max-width:860px){
+    .navlinks{display:none;}
+    .nav-cta{display:none;}
+  }
+
+  /* ===================== HERO ===================== */
+  .hero{
+    position:relative;
+    padding:110px 0 90px;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:'';
+    position:absolute;
+    top:-220px; right:-180px;
+    width:560px; height:560px;
+    border-radius:50%;
+    background:radial-gradient(circle at 35% 35%, var(--gold-soft), transparent 70%);
+    opacity:.55;
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative;
+    display:grid;
+    grid-template-columns:1.15fr 0.85fr;
+    gap:64px;
+    align-items:end;
+  }
+  .hero-left h1{
+    font-size:clamp(40px,5.6vw,72px);
+    margin-top:22px;
+    max-width:680px;
+  }
+  .hero-left h1 .accent{
+    color:var(--terracotta);
+    font-style:italic;
+  }
+  .hero-sub{
+    margin-top:24px;
+    font-size:18px;
+    color:var(--ink-soft);
+    max-width:480px;
+    line-height:1.6;
+  }
+  .hero-actions{
+    margin-top:38px;
+    display:flex;
+    gap:16px;
+    align-items:center;
+    flex-wrap:wrap;
+  }
+  .btn-primary{
+    background:var(--terracotta);
+    color:var(--paper);
+    padding:15px 28px;
+    border-radius:8px;
+    font-weight:700;
+    font-size:15px;
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+    box-shadow:var(--shadow);
+  }
+  .btn-primary:hover{transform:translateY(-2px); background:#9c4424;}
+  .btn-ghost{
+    font-weight:700;
+    font-size:15px;
+    color:var(--ink);
+    border-bottom:2px solid var(--ink);
+    padding-bottom:3px;
+    transition:border-color .2s ease, color .2s ease;
+  }
+  .btn-ghost:hover{border-color:var(--terracotta); color:var(--terracotta);}
+
+  /* ledger card — signature element preview in hero */
+  .ledger-card{
+    background:var(--ink);
+    color:var(--paper);
+    border-radius:14px;
+    padding:30px 28px;
+    position:relative;
+    box-shadow:0 30px 60px rgba(26,31,26,0.28);
+    transform:rotate(-1.2deg);
+  }
+  .ledger-card .lc-head{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--gold-soft);
+    border-bottom:1px solid rgba(247,244,237,0.18);
+    padding-bottom:14px;
+    margin-bottom:16px;
+    display:flex;
+    justify-content:space-between;
+  }
+  .lc-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    padding:11px 0;
+    border-bottom:1px dashed rgba(247,244,237,0.14);
+    font-size:14.5px;
+  }
+  .lc-row:last-of-type{border-bottom:none;}
+  .lc-row .label{color:rgba(247,244,237,0.7);}
+  .lc-row .val{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:500;
+    color:var(--gold-soft);
+  }
+  .lc-foot{
+    margin-top:18px;
+    padding-top:16px;
+    border-top:1px solid rgba(247,244,237,0.18);
+    font-size:13px;
+    color:rgba(247,244,237,0.65);
+    font-style:italic;
+    font-family:'Fraunces',serif;
+  }
+
+  /* ===================== TRUST STRIP ===================== */
+  .trust{
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    background:var(--paper-dim);
+  }
+  .trust-inner{
+    display:flex;
+    align-items:center;
+    gap:46px;
+    padding:22px 0;
+    flex-wrap:wrap;
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px;
+    letter-spacing:.06em;
+    color:var(--ink-soft);
+  }
+  .trust-inner strong{color:var(--ink); font-weight:700;}
+
+  /* ===================== SECTION SHARED ===================== */
+  section{padding:100px 0;}
+  .section-head{
+    max-width:620px;
+    margin-bottom:56px;
+  }
+  .section-head h2{
+    font-size:clamp(30px,3.6vw,44px);
+    margin-top:16px;
+  }
+  .section-head p{
+    margin-top:16px;
+    color:var(--ink-soft);
+    font-size:16.5px;
+    line-height:1.6;
+  }
+
+  /* ===================== PROBLEM / APPROACH ===================== */
+  .approach{background:var(--paper-dim);}
+  .approach-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:var(--line-strong);
+    border:1px solid var(--line-strong);
+    border-radius:14px;
+    overflow:hidden;
+  }
+  .approach-card{
+    background:var(--paper);
+    padding:38px 32px;
+  }
+  .approach-card .num{
+    font-family:'JetBrains Mono',monospace;
+    font-size:12px;
+    color:var(--terracotta);
+    letter-spacing:.1em;
+  }
+  .approach-card h3{
+    font-size:22px;
+    margin-top:14px;
+    margin-bottom:12px;
+  }
+  .approach-card p{
+    font-size:14.5px;
+    color:var(--ink-soft);
+    line-height:1.65;
+  }
+  @media (max-width:860px){
+    .approach-grid{grid-template-columns:1fr;}
+  }
+
+  /* ===================== SERVICES (the ledger, expanded) ===================== */
+  .services .wrap{position:relative;}
+  .ledger-table{
+    border:1px solid var(--line-strong);
+    border-radius:16px;
+    overflow:hidden;
+    background:var(--paper);
+  }
+  .ledger-row{
+    display:grid;
+    grid-template-columns:64px 1.4fr 1.6fr 0.8fr;
+    align-items:center;
+    padding:28px 32px;
+    border-bottom:1px solid var(--line);
+    gap:24px;
+    transition:background .2s ease;
+  }
+  .ledger-row:last-child{border-bottom:none;}
+  .ledger-row:hover{background:var(--paper-dim);}
+  .ledger-row .li-num{
+    font-family:'JetBrains Mono',monospace;
+    color:var(--terracotta);
+    font-size:15px;
+    font-weight:500;
+  }
+  .ledger-row h3{
+    font-size:21px;
+  }
+  .ledger-row .li-desc{
+    font-size:14.5px;
+    color:var(--ink-soft);
+    line-height:1.6;
+  }
+  .ledger-row .li-tag{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    text-align:right;
+  }
+  .ledger-head-row{
+    display:grid;
+    grid-template-columns:64px 1.4fr 1.6fr 0.8fr;
+    padding:18px 32px;
+    background:var(--ink);
+    color:var(--paper);
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    gap:24px;
+  }
+  .ledger-head-row span:last-child{text-align:right;}
+  @media (max-width:760px){
+    .ledger-row, .ledger-head-row{grid-template-columns:36px 1fr; row-gap:8px;}
+    .ledger-row .li-desc, .ledger-row .li-tag{grid-column:2/3;}
+    .ledger-head-row span:nth-child(3), .ledger-head-row span:nth-child(4){display:none;}
+  }
+
+  /* ===================== PROCESS / TIMELINE ===================== */
+  .process{background:var(--ink); color:var(--paper);}
+  .process .section-head p{color:rgba(247,244,237,0.7);}
+  .process .eyebrow{color:var(--gold-soft);}
+  .process .eyebrow::before{background:var(--gold-soft);}
+  .timeline{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:28px;
+    position:relative;
+  }
+  .timeline::before{
+    content:'';
+    position:absolute;
+    top:13px; left:0; right:0;
+    height:1px;
+    background:rgba(247,244,237,0.2);
+  }
+  .t-step{position:relative; padding-top:42px;}
+  .t-dot{
+    position:absolute;
+    top:0; left:0;
+    width:27px;height:27px;
+    border-radius:50%;
+    background:var(--ink);
+    border:1.5px solid var(--gold-soft);
+    color:var(--gold-soft);
+    font-family:'JetBrains Mono',monospace;
+    font-size:11px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .t-step h3{
+    font-size:19px;
+    margin-bottom:10px;
+    font-family:'Fraunces',serif;
+  }
+  .t-step p{
+    font-size:14px;
+    color:rgba(247,244,237,0.65);
+    line-height:1.6;
+  }
+  @media (max-width:860px){
+    .timeline{grid-template-columns:1fr 1fr; row-gap:40px;}
+    .timeline::before{display:none;}
+  }
+
+  /* ===================== RESULTS / NUMBERS ===================== */
+  .results-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:0;
+    border-top:1px solid var(--line-strong);
+    border-bottom:1px solid var(--line-strong);
+  }
+  .result-cell{
+    padding:38px 28px;
+    border-right:1px solid var(--line);
+    text-align:left;
+  }
+  .result-cell:last-child{border-right:none;}
+  .result-cell .figure{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:42px;
+    color:var(--terracotta);
+  }
+  .result-cell .figure span{font-size:22px;}
+  .result-cell .desc{
+    margin-top:8px;
+    font-size:13.5px;
+    color:var(--ink-soft);
+    line-height:1.5;
+  }
+  @media (max-width:860px){
+    .results-grid{grid-template-columns:1fr 1fr;}
+    .result-cell{border-bottom:1px solid var(--line);}
+  }
+
+  /* ===================== CTA BAND ===================== */
+  .cta-band{
+    background:linear-gradient(135deg, var(--ink) 0%, #2b3327 100%);
+    color:var(--paper);
+    border-radius:24px;
+    margin:0 auto;
+    max-width:var(--max);
+    padding:70px 60px;
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .cta-band::after{
+    content:'';
+    position:absolute;
+    bottom:-140px; left:-100px;
+    width:380px;height:380px;
+    border-radius:50%;
+    background:radial-gradient(circle, var(--terracotta), transparent 70%);
+    opacity:.35;
+  }
+  .cta-band h2{
+    font-size:clamp(28px,4vw,42px);
+    position:relative;
+    z-index:1;
+  }
+  .cta-band p{
+    margin-top:14px;
+    color:rgba(247,244,237,0.7);
+    font-size:16px;
+    position:relative;
+    z-index:1;
+  }
+  .cta-band .hero-actions{
+    justify-content:center;
+    margin-top:32px;
+    position:relative;
+    z-index:1;
+  }
+  .cta-band .btn-ghost{color:var(--paper); border-color:var(--paper);}
+  .cta-band .btn-ghost:hover{color:var(--gold-soft); border-color:var(--gold-soft);}
+
+  /* ===================== FOOTER ===================== */
+  footer{
+    padding:60px 0 36px;
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:40px;
+    border-bottom:1px solid var(--line);
+  }
+  .footer-grid h4{
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin-bottom:16px;
+  }
+  .footer-grid p, .footer-grid a{
+    display:block;
+    font-size:14.5px;
+    color:var(--ink-soft);
+    margin-bottom:10px;
+  }
+  .footer-grid a:hover{color:var(--terracotta);}
+  .footer-bottom{
+    padding-top:24px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:13px;
+    color:var(--ink-soft);
+    flex-wrap:wrap;
+    gap:10px;
+  }
+
+  /* ===================== reveal animation ===================== */
+  .reveal{
+    opacity:0;
+    transform:translateY(18px);
+    transition:opacity .7s ease, transform .7s ease;
+  }
+  .reveal.in{
+    opacity:1;
+    transform:translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      <span class="mark"></span>
+      Dream One
+      <span class="tag">Digital Marketing</span>
+    </div>
+    <div class="navlinks">
+      <a href="#approach">Approach</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#results">Results</a>
+    </div>
+    <a href="#contact" class="nav-cta">Start a project</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-left">
+      <div class="eyebrow">Business Growth Partner — Madurai</div>
+      <h1>We don't run ads.<br>We grow <span class="accent">local businesses.</span></h1>
+      <p class="hero-sub">Dream One partners with salons, retailers, and ambitious local brands — turning Meta Ads, lead generation, and offline strategy into one accountable growth system.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Book a growth call →</a>
+        <a href="#services" class="btn-ghost">See what we run</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="ledger-card">
+        <div class="lc-head">
+          <span>Growth Ledger</span>
+          <span>FY 25–26</span>
+        </div>
+        <div class="lc-row"><span class="label">New leads / month</span><span class="val">+212%</span></div>
+        <div class="lc-row"><span class="label">Branches scaled</span><span class="val">1 → 2</span></div>
+        <div class="lc-row"><span class="label">Cost per lead</span><span class="val">↓ 38%</span></div>
+        <div class="lc-row"><span class="label">Retailer outreach</span><span class="val">WhatsApp-led</span></div>
+        <div class="lc-foot">"Every campaign is a line item we're accountable for."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap trust-inner">
+    <span><strong>Built for:</strong> Salons &amp; Beauty</span>
+    <span><strong>Built for:</strong> Wholesale &amp; Garments</span>
+    <span><strong>Built for:</strong> Real Estate</span>
+    <span><strong>Built for:</strong> Clinics &amp; Local Services</span>
+  </div>
+</div>
+
+<section class="approach" id="approach">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Why Dream One</div>
+      <h2>Ads are the easy part. Growth is the job.</h2>
+      <p>Most agencies hand you a report full of clicks. We hand you a plan — and stay in it until your business actually moves.</p>
+    </div>
+    <div class="approach-grid">
+      <div class="approach-card reveal">
+        <div class="num">01</div>
+        <h3>Outcome, not output</h3>
+        <p>We price and pitch around what grows your business — bookings, footfall, retailer orders — not impressions or "engagement."</p>
+      </div>
+      <div class="approach-card reveal">
+        <div class="num">02</div>
+        <h3>On the ground, not just on Meta</h3>
+        <p>Campaign structure, offline outreach, retention scripts, telecalling tools — we build the full system around the ad spend.</p>
+      </div>
+      <div class="approach-card reveal">
+        <div class="num">03</div>
+        <h3>One partner, full accountability</h3>
+        <p>No hand-offs between strategist, designer, and caller. One growth partner who owns the number end to end.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">What we run</div>
+      <h2>Every engagement, one ledger.</h2>
+      <p>Each line below is a real capability we've run for real clients — not a service-page placeholder.</p>
+    </div>
+    <div class="reveal">
+      <div class="ledger-head-row">
+        <span>No.</span>
+        <span>Service</span>
+        <span>What it does</span>
+        <span>Format</span>
+      </div>
+      <div class="ledger-table">
+        <div class="ledger-row">
+          <span class="li-num">01</span>
+          <h3>Meta Ads &amp; Lead Gen</h3>
+          <p class="li-desc">Campaign structure, creative testing, and ongoing optimisation built around a real cost-per-lead target — not vanity metrics.</p>
+          <span class="li-tag">Always-on</span>
+        </div>
+        <div class="ledger-row">
+          <span class="li-num">02</span>
+          <h3>Growth Roadmaps</h3>
+          <p class="li-desc">A location-specific plan — ad strategy, offline outreach, and retention — for a new branch or a stalled location.</p>
+          <span class="li-tag">Project</span>
+        </div>
+        <div class="ledger-row">
+          <span class="li-num">03</span>
+          <h3>Telecalling &amp; Outreach Systems</h3>
+          <p class="li-desc">Lead trackers, call scripts, and WhatsApp outreach in Tamil — built for retailers and wholesale relationships.</p>
+          <span class="li-tag">Build + handover</span>
+        </div>
+        <div class="ledger-row">
+          <span class="li-num">04</span>
+          <h3>Local SEO &amp; Visibility</h3>
+          <p class="li-desc">Google Business, local search, and review systems for businesses that live or die by their map pin.</p>
+          <span class="li-tag">Always-on</span>
+        </div>
+        <div class="ledger-row">
+          <span class="li-num">05</span>
+          <h3>Brand &amp; Product Design</h3>
+          <p class="li-desc">UI design and product thinking for businesses that need more than a poster — from app screens to ordering systems.</p>
+          <span class="li-tag">Project</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">How we work</div>
+      <h2>Four stages. No black box.</h2>
+      <p>You always know which stage your business is at, and what we're measuring next.</p>
+    </div>
+    <div class="timeline">
+      <div class="t-step reveal">
+        <div class="t-dot">01</div>
+        <h3>Diagnose</h3>
+        <p>We map your current funnel, spend, and bottleneck before touching a single ad.</p>
+      </div>
+      <div class="t-step reveal">
+        <div class="t-dot">02</div>
+        <h3>Build</h3>
+        <p>Campaigns, creative, and outreach tools go live — sized to your real budget.</p>
+      </div>
+      <div class="t-step reveal">
+        <div class="t-dot">03</div>
+        <h3>Run &amp; tighten</h3>
+        <p>Weekly optimisation against cost-per-lead and conversion, not just reach.</p>
+      </div>
+      <div class="t-step reveal">
+        <div class="t-dot">04</div>
+        <h3>Scale</h3>
+        <p>Once the system works, we expand it to the next branch, city, or channel.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="results" id="results">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Track record</div>
+      <h2>Numbers we're accountable for.</h2>
+    </div>
+    <div class="results-grid reveal">
+      <div class="result-cell">
+        <div class="figure">2<span>branches</span></div>
+        <div class="desc">A single salon client scaled to two active locations on the back of a structured Meta Ads + retention plan.</div>
+      </div>
+      <div class="result-cell">
+        <div class="figure">↓38<span>%</span></div>
+        <div class="desc">Typical cost-per-lead reduction once campaign structure and creative testing are tightened.</div>
+      </div>
+      <div class="result-cell">
+        <div class="figure">100<span>% Tamil</span></div>
+        <div class="desc">Outreach scripts and WhatsApp messaging built natively for Tamil Nadu retailers and customers.</div>
+      </div>
+      <div class="result-cell">
+        <div class="figure">1<span>partner</span></div>
+        <div class="desc">One person owns strategy, creative, and execution — no hand-offs, no diluted accountability.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <h2>Let's open your growth ledger.</h2>
+      <p>Tell us about your business — we'll tell you exactly where the next lead is coming from.</p>
+      <div class="hero-actions">
+        <a href="mailto:hello@dreamone.in" class="btn-primary">Email hello@dreamone.in →</a>
+        <a href="https://wa.me/910000000000" class="btn-ghost">Message on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Dream One Digital Marketing</h4>
+        <p style="color:var(--ink); font-weight:600; max-width:320px;">Business Growth Partner for local brands across Madurai and Tamil Nadu.</p>
+      </div>
+      <div>
+        <h4>Navigate</h4>
+        <a href="#approach">Approach</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#results">Results</a>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <a href="mailto:hello@dreamone.in">hello@dreamone.in</a>
+        <a href="https://wa.me/910000000000">WhatsApp</a>
+        <a href="#">Madurai, Tamil Nadu</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dream One Digital Marketing. All rights reserved.</span>
+      <span>Built &amp; run from Madurai.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:0.15});
+  reveals.forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
